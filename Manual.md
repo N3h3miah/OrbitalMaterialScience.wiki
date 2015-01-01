@@ -1,3 +1,3 @@
 # Manual
 
-## [Contracts|Contracts]
+## [[Contracts|Contracts]]
