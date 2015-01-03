@@ -15,7 +15,7 @@ And 2 support parts:
 ## Requirements
 **Installation:**
 
-You need [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/53134) to run the the KEES experiments. For a future version try to develop a workaround for installations without KAS.
+You need [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) to run the the KEES experiments. For a future version try to develop a workaround for installations without KAS.
 
 **Gameplay:**
 
