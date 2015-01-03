@@ -15,4 +15,4 @@ How to use the Orbital Material Science Mod and some background to the real life
 
 ### [[KEES Contracts|KEESContracts]]
 
-### [[OSSS Contracts|OSSSContracts]]
+### [[OSMS Contracts|OSMSContracts]]
