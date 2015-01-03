@@ -1,5 +1,5 @@
 # KEES Contracts
-KEES contracts will ask you to run KEES-Experiments in Orbit around planets and moons. The contracts will only show unlocked experiments and asks only for celestial bodies you have already reached. To fulfill the contract you must run the experiment in orbit of the celestial body and return it to Kerbin and recover it. 
+KEES contracts will ask you to run KEES-Experiments in Orbit around planets and moons. The contracts will only show unlocked experiments and asks only for celestial bodies you have already reached. To fulfill the contract you must run the experiment in orbit around the celestial body and return it to Kerbin and recover it. 
 
 ## Requirements
 
