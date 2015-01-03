@@ -1,3 +1,3 @@
-# Welcome to the Orbital Material Science wiki
+# Welcome to the Orbital Material Science Wiki
 
-## [[Manual|Manual]]
+## [[How to use Orbital Material Science|Manual]]
