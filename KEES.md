@@ -10,7 +10,7 @@ KEES adds 4 new experiments to the KSP science program:
 
 And 2 support parts:
 * [[Passive Experiment Carrier (PEC)|PEC]]
-* [[Payload Carrier|PC]]
+* [[Payload Carrier (PC)|PC]]
 
 ## Requirements
 **Installation:**
