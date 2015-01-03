@@ -1,9 +1,14 @@
 # Manual
 
-How to use the different part of the Orbital Material Science Mod:
+How to use the Orbital Material Science Mod and some background to the real life science that inspired this mod.
 
-## [[Kerbal Environmental Effects Study (KEES)|KEES]]
+## Research Programs
 
-## [[Orbital Space Station Science (OSSS)|OSSS]]
+### [[Kerbal Environmental Effects Study (KEES)|KEES]]
+
+### [[Orbital Space Station Science (OSSS)|OSSS]]
+
+***
+
 
 ## [[Contracts|Contracts]]
