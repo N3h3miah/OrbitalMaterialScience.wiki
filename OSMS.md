@@ -14,7 +14,7 @@ The Orbital Station Material Science program runs complex experiments in dedicat
 * [[3D Printer Experiments|3PRExperiments]]
 * [[Exposure Experiments|MEPExperiments]]
 
-## Run experiment
+## Run an OSMS-experiment
 
 1. Build a space station with a [[MSL-1000|MSL1000]] and the necessary lab equipment.
 1. Dock a ship with an experiment pod to the station.
