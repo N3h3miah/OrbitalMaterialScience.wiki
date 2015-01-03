@@ -1,3 +1,3 @@
-#Polished Plate Micrometeoroid and Debris (PPMD)
+#Orbital Debris Collector (ODC)
 
 ![KEES Experiments](http://i.imgur.com/PU7XdTX.png)
