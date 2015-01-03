@@ -6,7 +6,7 @@ How to use the Orbital Material Science Mod and some background to the real life
 
 ### [[Kerbal Environmental Effects Study (KEES)|KEES]]
 
-### [[Orbital Space Station Science (OSSS)|OSSS]]
+### [[Orbital Station Material Science (OSMS)|OSMS]]
 
 ***
 
