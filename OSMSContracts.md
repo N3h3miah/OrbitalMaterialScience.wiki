@@ -1,4 +1,4 @@
-# OSSS Contracts
+# OSMS Contracts
 
 **Planned Feature: The following is a concept of future feature and subject of change and review. (Feedback welcome)**
 
