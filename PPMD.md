@@ -5,7 +5,7 @@
 _TODO: Desc + Historic Facts_
 
 ####Stats:
-**Science resource needed:** 3 [[ExposureTime|Resources]]
+**Science resource needed:** 3 [[ExposureTime|Resources]] (3h)
 
 **Equipment needed:** Mounted on a [[PEC|PEC]] on the outside of the space craft
 
