@@ -5,7 +5,7 @@ Print some test parts on space to demonstrate and test the capabilities of your 
 ####Stats:
 **Science resource needed:** 100 [[3D_PrintLayer|Resources]] (10h)
 
-**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3p-printer-rack-3pr]]
+**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3d-printer-rack-3pr]]
 
 **Needed tech:** Specialized Construction
 
@@ -21,7 +21,7 @@ Print some lab tool and return them for inspection to KSC. You need a Material S
 ####Stats:
 **Science resource needed:** 200 [[3D_PrintLayer|Resources]] (20h)
 
-**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3p-printer-rack-3pr]]
+**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3d-printer-rack-3pr]]
 
 **Needed tech:** Specialized Construction
 
@@ -37,7 +37,7 @@ Jebediah played with the object scanner in Wernher Von Kerman’s lab and send y
 ####Stats:
 **Science resource needed:** 300 [[3D_PrintLayer|Resources]] (30h)
 
-**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3p-printer-rack-3pr]]
+**Equipment needed:** [[MSL-1000 with 3D-Printer Rack (3PR)|MSL1000#3d-printer-rack-3pr]]
 
 **Needed tech:** Advanced Metalworks
 
