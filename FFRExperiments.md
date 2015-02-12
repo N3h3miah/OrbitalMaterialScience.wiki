@@ -5,7 +5,7 @@ Increase the understanding of capillary flow in the absence of gravity. You need
 ####Stats:
 **Science resource needed:** 22 [[FFRTestRun|Resources]] (36.6h)
 
-**Equipment needed:** [[MSL-1000 with Fluid Flow Rack (FFR)|MSL1000#fluid-flow-rack-ffr)]]
+**Equipment needed:** [[MSL-1000 with Fluid Flow Rack (FFR)|MSL1000#fluid-flow-rack-ffr]]
 
 **Needed tech:** Fuel Systems
 
@@ -21,7 +21,7 @@ The Capillary Flow Experiment is a suite of fluid physics experiments that inves
 ####Stats:
 **Science resource needed:** 40 [[FFRTestRun|Resources]] (66.6h)
 
-**Equipment needed:** [[MSL-1000 with Fluid Flow Rack (FFR)|MSL1000#fluid-flow-rack-ffr)]]
+**Equipment needed:** [[MSL-1000 with Fluid Flow Rack (FFR)|MSL1000#fluid-flow-rack-ffr]]
 
 **Needed tech:** Heavier Rocketry
 
